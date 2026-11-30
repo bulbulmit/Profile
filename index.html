@@ -1,333 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Portfolio of Md. Bulbul Ahmed, IT Officer and IT Professional.">
     <title>Md. Bulbul Ahmed | IT Professional</title>
-
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
 </head>
-
 <body>
-
     <!-- Navbar -->
     <header>
         <nav class="navbar">
+            <a class="logo" href="#home">Bulbul Ahmed</a>
 
-            <div class="logo">
-                Bulbul Ahmed
-            </div>
+         <ul class="nav-links">
+    <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+    <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+    <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+    <li><a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+    <li><a href="#skills"><i class="fa-solid fa-gear"></i> Skills</a></li>
+    <li><a href="#projects"><i class="fa-solid fa-folder"></i> Projects</a></li>
+    <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+</ul>
 
-            <ul class="nav-links">
-                <li><a href="#home" target="_blank">Home</a></li>
-                <li><a href="#about"target="_blank">About</a></li>
-                <li><a href="#education"target="_blank">Education</a></li>
-                <li><a href="#experience"target="_blank">Experience</a></li>
-                <li><a href="#skills"target="_blank">Skills</a></li>
-                <li><a href="#projects"target="_blank">Projects</a></li>
-                <li><a href="#contact"target="_blank">Contact</a></li>
-            </ul>
-
-            <button id="theme-btn">🌙</button>
-
+            <button id="theme-btn" type="button" aria-label="Switch to dark mode" title="Toggle dark mode">🌙</button>
         </nav>
     </header>
 
+    <main>
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="hello">Hello, I'm</p>
+                <h1>Md. Bulbul Ahmed</h1>
+                <h2>IT Officer &amp; IT Professional</h2>
+                <p>M.Sc. in IT_Information Technology | EEE Graduate | Networking | Computer Hardware & Software</p>
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
-
-        <div class="hero-text">
-
-            <p class="hello">Hello, I'm</p>
-
-            <h1>Md. Bulbul Ahmed</h1>
-
-            <h2>IT Officer & IT Professional</h2>
-
-            <p>
-                EEE Graduate | M.Sc. in Information Technology
-                | Networking | Computer Hardware | Software Support
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#contact" class="btn">
-                    Contact Me
-                </a>
-
-                <a href="./CV/CV.pdf" target="_blank" class="btn secondary">Download CV
-                </a>
-            </div>
-
-        </div>
-
-
-        <div class="hero-image">
-
-         <img src="./Images/profile.jpg" alt="Profile">
-
-        </div>
-
-    </section>
-
-
-    <!-- About -->
-    <section id="about" class="section">
-
-        <h2 class="section-title">
-            About Me
-        </h2>
-
-        <div class="about-content">
-
-            <div>
-                <img src="Images/profile.jpg"
-                     alt="Profile"
-                     class="about-image">
-            </div>
-
-            <div class="about-text">
-
-                <h3>IT Professional</h3>
-
-                <p>
-                    I am an IT professional with an academic
-                    background in Electrical and Electronic
-                    Engineering and Information Technology.
-                </p>
-
-                <p>
-                    I am interested in networking, system
-                    administration, IT support, cybersecurity
-                    and modern information technology.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Education -->
-    <section id="education" class="section">
-
-        <h2 class="section-title">
-            Education
-        </h2>
-
-        <div class="cards">
-
-            <div class="card">
-
-                <h3>M.Sc. in Information Technology</h3>
-
-                <p>
-                    Jahangirnagar University
-                </p>
-
-                <span>
-                    Continuing
-                </span>
-
-            </div>
-
-
-            <div class="card">
-
-                <h3>B.Sc. in Electrical & Electronic Engineering</h3>
-
-                <p>
-                    Bachelor of Science in Engineering
-                </p>
-
-            </div>
-              <div class="card">
-
-                <h4>Diploma in Telecommunications Technology</h4>
-
-                <p>
-                    Diploma in Engineering
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Experience -->
-    <section id="experience" class="section">
-
-        <h2 class="section-title">
-            Experience
-        </h2>
-
-        <div class="experience-card">
-
-            <h3>IT Officer</h3>
-
-            <h4>State University of Bangladesh</h4>
-
-            <p>
-                Responsible for IT support, networking,
-                hardware/software troubleshooting,
-                system administration and technical support.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Skills -->
-    <section id="skills" class="section">
-
-        <h2 class="section-title">
-            Technical Skills
-        </h2>
-
-        <div class="skills-container">
-
-            <div class="skill">
-                <h3>Networking</h3>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 85%;">
-                        85%
-                    </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Contact Me</a>
+                    <a href="./CV/CV.pdf" target="_blank" rel="noopener" class="btn secondary">Download CV</a>
                 </div>
             </div>
 
+            <div class="hero-image">
+                <img src="./Images/profile.jpg" alt="Md. Bulbul Ahmed profile photo">
+            </div>
+        </section>
 
-            <div class="skill">
-                <h3>IT Support</h3>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 90%;">
-                        90%
-                    </div>
+        <!-- About -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div>
+                    <img src="./Images/profile.jpg" alt="Md. Bulbul Ahmed" class="about-image">
+                </div>
+                <div class="about-text">
+                    <h3>IT Professional</h3>
+                    <p>About Me
+
+Hello! I'm currently pursuing my Master's in Information Technology (IT) at Jahangirnagar University, with a Bachelor's degree in Electrical and Electronic Engineering (EEE).
+
+I am a passionate IT professional currently working as an IT Officer at State University of Bangladesh. I have practical experience in IT support, computer networking, system management, hardware and software troubleshooting, and technical solutions.
+
+Alongside my professional career, I have a strong interest in Web Design, Graphic Design, Data Entry, and Digital Marketing. I enjoy exploring new technologies, solving technical problems, and continuously developing my skills.
+
+My goal is to grow as a technology professional and contribute to innovative digital solutions.
+
+"Learning, Growing, and Creating with Technology."</p>
+                    <p>I am interested in networking, system administration, hardware & software Engineering, IT support, cybersecurity and modern information technology.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>M.Sc. in Information Technology</h3>
+                    <p>Jahangirnagar University</p>
+                    <span>Continuing</span>
+                </article>
+
+                <article class="card">
+                    <h3>B.Sc. in Electrical &amp; Electronic Engineering</h3>
+                    <p>Bachelor of Science in Engineering</p>
+                </article>
+
+                <article class="card">
+                    <h3>Diploma in Telecommunications Technology</h3>
+                    <p>Diploma in Engineering</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <h2 class="section-title">Experience</h2>
+            <article class="experience-card">
+                <h3>IT Officer</h3>
+                <h4>State University of Bangladesh</h4>
+                <P>
+<P></p> Area of experienced :
+
+<p></p> Area of experienced :
+<p></p> Install and configure computer windows, hardware & Software
+<p></p> ERP software & Windows Server setup maintain.
+<p></p> Computer Networking-LAN/MAN/WAN
+<p></p> Access Point/Cisco/Mikrotik & Wi-Fi Router Configuration
+<p></p> Access control/Attendance machine/ Multimedia projector setup & Maintain
+<p></p> Telephone/IP phone setup and configuration.
+<p></p> Microsoft Word, Excel, Power Point.
+<p></p> Perform any other job assigns by the management.
+
+            </article>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill">
+                    <h3>Networking</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 95%;">95%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>Computer Hardware</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 90%;">90%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>Computer Software</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 90%;">90%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>IT Support</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 90%;">90%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>System Administration</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 90%;">90%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>Cybersecurity</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 85%;">85%</div></div>
+                </div>
+                <div class="skill">
+                    <h3>Web Design and Development</h3>
+                    <div class="progress"><div class="progress-bar" style="width: 70%;">70%</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Network Management</h3>
+                    <p>Network configuration, monitoring and troubleshooting project.</p>
+                </article>
+                <article class="card">
+                    <h3>IT Support System</h3>
+                    <p>Hardware and software troubleshooting and IT support management.</p>
+                </article>
+                <article class="card">
+                    <h3>Web Design & Development</h3>
+                    <p>Software design and Development using HTML, CSS, Java Script, Bootstrap, PHP, Laravel, SQL_Mysql</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        
+
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Contact Section -->
+
+
+<!-- Contact Section -->
+
+<!-- Contact Section Start -->
+<section id="contact" class="contact-section">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+        <!-- Left Side: Contact Information -->
+        <div class="contact-card">
+
+            <h3>Contact Information</h3>
+
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>bulbultct@gmail.com</p>
                 </div>
             </div>
 
-
-            <div class="skill">
-                <h3>System Administration</h3>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 80%;">
-                        80%
-                    </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+8801738818749</p>
                 </div>
             </div>
 
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Present Address</h4>
+                    <p>Khanchan, Purbachal, Dhaka, Bangladesh</p>
+                </div>
+            </div>
 
-            <div class="skill">
-                <h3>Cybersecurity</h3>
-                <div class="progress">
-                    <div class="progress-bar" style="width: 70%;">
-                        70%
-                    </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-house"></i>
+                <div>
+                    <h4>Permanent Address</h4>
+                    <p>Dowail, Sharishabari, Jamalpur</p>
                 </div>
             </div>
 
         </div>
 
-    </section>
 
+        <!-- Right Side: Social Media -->
+        
+<!-- Right Side: Social Media -->
+<div class="contact-card">
 
-    <!-- Projects -->
-    <section id="projects" class="section">
+    <h3>My Social Media Info</h3>
 
-        <h2 class="section-title">
-            My Projects
-        </h2>
+    <div class="social-item">
+        <a href="YOUR_FACEBOOK_LINK" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+        </a>
+    </div>
 
-        <div class="cards">
+    <div class="social-item">
+        <a href="YOUR_INSTAGRAM_LINK" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+    </div>
 
-            <div class="card">
+    <div class="social-item">
+        <a href="YOUR_LINKEDIN_LINK" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin"></i>
+            <span>LinkedIn</span>
+        </a>
+    </div>
 
-                <h3>Network Management</h3>
+    <div class="social-item">
+        <a href="YOUR_YOUTUBE_LINK" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-youtube"></i>
+            <span>YouTube</span>
+        </a>
+    </div>
 
-                <p>
-                    Network configuration, monitoring
-                    and troubleshooting project.
-                </p>
+    <div class="social-item">
+        <a href="YOUR_TWITTER_LINK" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-x-twitter"></i>
+            <span>Twitter</span>
+        </a>
+    </div>
 
-            </div>
+    <div class="social-item">
+        <a href="https://api.whatsapp.com/send/?phone=8801738818749&text&type=phone_number&app_absent=0" target="_blank"
+           rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp</span>
+        </a>
+    </div>
 
+</div>
 
-            <div class="card">
-
-                <h3>IT Support System</h3>
-
-                <p>
-                    Hardware and software troubleshooting
-                    and IT support management.
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <h3>Personal Portfolio</h3>
-
-                <p>
-                    Responsive personal portfolio website
-                    using HTML, CSS and JavaScript.
-                </p>
-
-            </div>
 
         </div>
 
-    </section>
+    </div>
+
+</section>
+<!-- Contact Section End -->
 
 
-    <!-- Contact -->
-    <section id="contact" class="section">
-
-        <h2 class="section-title">
-            Contact Me
-        </h2>
-
-        <div class="contact-box">
-
-            <p>
-                📧 Email:
-                bulbultct@gmail.com
-            </p>
-
-            <p>
-                📱 Phone:
-                +8801738818749
-            </p>
-
-            <p>
-                Location:
-                Present Address: khanchan, South Purbachal, Dhaka, Bangladesh
-                Location:Permanent Address: Dowail, Sharishabari, Jamalpur
-            </p>
-
-        </div>
-
-    </section>
-
+    </main>
 
     <!-- Footer -->
     <footer>
-
-        <p>
-            © 2026 Md. Bulbul Ahmed.
-            All Rights Reserved.
-        </p>
-
+        <p>&copy; <span id="year">2026</span> Md. Bulbul Ahmed. All Rights Reserved.</p>
     </footer>
-
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
